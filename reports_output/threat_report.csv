@@ -1,0 +1,16 @@
+﻿source,threat_type,severity,description,src_ip,cvss_score,action_taken
+suricata,Attempted Information Leak,HIGH,[ALLOWED] ET SCAN Potential SSH Scan | 192.168.1.105 → 10.0.0.1:80,192.168.1.105,,[ИМИТАЦИЯ] IP 192.168.1.105 добавлен в блок-лист
+suricata,Attempted Information Leak,HIGH,[BLOCKED] ET SCAN Potential SSH Scan | 203.0.113.42 → 10.0.0.1:22,203.0.113.42,,[ИМИТАЦИЯ] IP 203.0.113.42 добавлен в блок-лист
+suricata,A Network Trojan was Detected,CRITICAL,[ALLOWED] ET MALWARE Known Malicious HTTP/S User-Agent | 198.51.100.77 → 10.0.0.5:443,198.51.100.77,,[ИМИТАЦИЯ] IP 198.51.100.77 добавлен в блок-лист
+suricata,Attempted Administrator Privilege Gain,CRITICAL,[BLOCKED] ET SCAN Potential RDP Brute Force | 203.0.113.42 → 10.0.0.1:3389,203.0.113.42,,IP 203.0.113.42 уже заблокирован
+suricata,Attempted User Privilege Gain,CRITICAL,[ALLOWED] ET EXPLOIT EternalBlue SMBv1 MS17-010 Exploit | 172.16.0.200 → 10.0.0.3:445,172.16.0.200,,[ИМИТАЦИЯ] IP 172.16.0.200 добавлен в блок-лист
+suricata,A Network Trojan was Detected,CRITICAL,[ALLOWED] ET TROJAN Generic - POST To gate.php With PowerShell | 198.51.100.77 → 10.0.0.7:80,198.51.100.77,,IP 198.51.100.77 уже заблокирован
+suricata,Attempted Information Leak,MEDIUM,[ALLOWED] ET SCAN Nmap Scripting Engine User-Agent Detected | 10.0.0.99 → 10.0.0.1:8080,10.0.0.99,,"Событие зафиксировано, мониторинг продолжается"
+suricata,Attempted Information Leak,HIGH,[BLOCKED] ET SCAN Potential SSH Scan | 203.0.113.42 → 10.0.0.1:22,203.0.113.42,,IP 203.0.113.42 уже заблокирован
+suricata,Malware Command and Control Activity Detected,CRITICAL,[ALLOWED] ET MALWARE Suspicious Encrypted C2 Traffic | 91.108.4.1 → 10.0.0.4:443,91.108.4.1,,[ИМИТАЦИЯ] IP 91.108.4.1 добавлен в блок-лист
+suricata,Attempted Administrator Privilege Gain,CRITICAL,[BLOCKED] ET SCAN Potential RDP Brute Force | 203.0.113.42 → 10.0.0.1:3389,203.0.113.42,,IP 203.0.113.42 уже заблокирован
+suricata,Suspicious DNS Activity,HIGH,Подозрительный DNS-трафик: 4 запросов к домену 'malware-c2.ru' от ['10.0.0.15'],10.0.0.15,,[ИМИТАЦИЯ] IP 10.0.0.15 добавлен в блок-лист
+vulners,Known Vulnerability,CRITICAL,SNYK:CONAN-OPENSSL-15123718: Stack-based Buffer Overflow | CVSS: 9.8,,9.8,Уведомление: требуется НЕМЕДЛЕННЫЙ патчинг систем
+vulners,Known Vulnerability,HIGH,SNYK:CONAN-OPENSSL-15123587: Stack-based Buffer Overflow | CVSS: 7.5,,7.5,Уведомление: запланировать обновление безопасности
+vulners,Known Vulnerability,HIGH,SNYK:CONAN-OPENSSL-15124519: Out-of-bounds Write | CVSS: 8.1,,8.1,Уведомление: запланировать обновление безопасности
+vulners,Known Vulnerability,HIGH,SNYK:RUBY-OPENSSL-6036190: Missing Cryptographic Step | CVSS: 7.5,,7.5,Уведомление: запланировать обновление безопасности

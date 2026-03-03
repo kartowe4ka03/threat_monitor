@@ -1,0 +1,310 @@
+{
+  "generated_at": "2026-03-03T09:05:01.124168+00:00",
+  "summary": {
+    "total_threats": 15,
+    "severity_distribution": {
+      "CRITICAL": 7,
+      "HIGH": 7,
+      "MEDIUM": 1,
+      "LOW": 0
+    },
+    "blocked_ips": [
+      "10.0.0.15",
+      "172.16.0.200",
+      "203.0.113.42",
+      "91.108.4.1",
+      "192.168.1.105",
+      "198.51.100.77"
+    ],
+    "top_source_ips": [
+      {
+        "ip": "203.0.113.42",
+        "count": 4
+      },
+      {
+        "ip": "198.51.100.77",
+        "count": 2
+      },
+      {
+        "ip": "192.168.1.105",
+        "count": 1
+      },
+      {
+        "ip": "172.16.0.200",
+        "count": 1
+      },
+      {
+        "ip": "10.0.0.99",
+        "count": 1
+      }
+    ],
+    "vulners_vulnerabilities": 4,
+    "suricata_alerts": 11
+  },
+  "threats": [
+    {
+      "source": "suricata",
+      "threat_type": "Attempted Information Leak",
+      "severity": "HIGH",
+      "description": "[ALLOWED] ET SCAN Potential SSH Scan | 192.168.1.105 → 10.0.0.1:80",
+      "src_ip": "192.168.1.105",
+      "cvss_score": null,
+      "action_taken": "[ИМИТАЦИЯ] IP 192.168.1.105 добавлен в блок-лист",
+      "raw_data": {
+        "timestamp": "2025-03-01T01:12:33.123456+0000",
+        "signature": "ET SCAN Potential SSH Scan",
+        "category": "Attempted Information Leak",
+        "action": "allowed",
+        "src_ip": "192.168.1.105",
+        "dest_ip": "10.0.0.1",
+        "dest_port": 80
+      }
+    },
+    {
+      "source": "suricata",
+      "threat_type": "Attempted Information Leak",
+      "severity": "HIGH",
+      "description": "[BLOCKED] ET SCAN Potential SSH Scan | 203.0.113.42 → 10.0.0.1:22",
+      "src_ip": "203.0.113.42",
+      "cvss_score": null,
+      "action_taken": "[ИМИТАЦИЯ] IP 203.0.113.42 добавлен в блок-лист",
+      "raw_data": {
+        "timestamp": "2025-03-01T01:15:44.234567+0000",
+        "signature": "ET SCAN Potential SSH Scan",
+        "category": "Attempted Information Leak",
+        "action": "blocked",
+        "src_ip": "203.0.113.42",
+        "dest_ip": "10.0.0.1",
+        "dest_port": 22
+      }
+    },
+    {
+      "source": "suricata",
+      "threat_type": "A Network Trojan was Detected",
+      "severity": "CRITICAL",
+      "description": "[ALLOWED] ET MALWARE Known Malicious HTTP/S User-Agent | 198.51.100.77 → 10.0.0.5:443",
+      "src_ip": "198.51.100.77",
+      "cvss_score": null,
+      "action_taken": "[ИМИТАЦИЯ] IP 198.51.100.77 добавлен в блок-лист",
+      "raw_data": {
+        "timestamp": "2025-03-01T01:18:02.345678+0000",
+        "signature": "ET MALWARE Known Malicious HTTP/S User-Agent",
+        "category": "A Network Trojan was Detected",
+        "action": "allowed",
+        "src_ip": "198.51.100.77",
+        "dest_ip": "10.0.0.5",
+        "dest_port": 443
+      }
+    },
+    {
+      "source": "suricata",
+      "threat_type": "Attempted Administrator Privilege Gain",
+      "severity": "CRITICAL",
+      "description": "[BLOCKED] ET SCAN Potential RDP Brute Force | 203.0.113.42 → 10.0.0.1:3389",
+      "src_ip": "203.0.113.42",
+      "cvss_score": null,
+      "action_taken": "IP 203.0.113.42 уже заблокирован",
+      "raw_data": {
+        "timestamp": "2025-03-01T01:25:33.789012+0000",
+        "signature": "ET SCAN Potential RDP Brute Force",
+        "category": "Attempted Administrator Privilege Gain",
+        "action": "blocked",
+        "src_ip": "203.0.113.42",
+        "dest_ip": "10.0.0.1",
+        "dest_port": 3389
+      }
+    },
+    {
+      "source": "suricata",
+      "threat_type": "Attempted User Privilege Gain",
+      "severity": "CRITICAL",
+      "description": "[ALLOWED] ET EXPLOIT EternalBlue SMBv1 MS17-010 Exploit | 172.16.0.200 → 10.0.0.3:445",
+      "src_ip": "172.16.0.200",
+      "cvss_score": null,
+      "action_taken": "[ИМИТАЦИЯ] IP 172.16.0.200 добавлен в блок-лист",
+      "raw_data": {
+        "timestamp": "2025-03-01T01:30:00.890123+0000",
+        "signature": "ET EXPLOIT EternalBlue SMBv1 MS17-010 Exploit",
+        "category": "Attempted User Privilege Gain",
+        "action": "allowed",
+        "src_ip": "172.16.0.200",
+        "dest_ip": "10.0.0.3",
+        "dest_port": 445
+      }
+    },
+    {
+      "source": "suricata",
+      "threat_type": "A Network Trojan was Detected",
+      "severity": "CRITICAL",
+      "description": "[ALLOWED] ET TROJAN Generic - POST To gate.php With PowerShell | 198.51.100.77 → 10.0.0.7:80",
+      "src_ip": "198.51.100.77",
+      "cvss_score": null,
+      "action_taken": "IP 198.51.100.77 уже заблокирован",
+      "raw_data": {
+        "timestamp": "2025-03-01T01:35:17.901234+0000",
+        "signature": "ET TROJAN Generic - POST To gate.php With PowerShell",
+        "category": "A Network Trojan was Detected",
+        "action": "allowed",
+        "src_ip": "198.51.100.77",
+        "dest_ip": "10.0.0.7",
+        "dest_port": 80
+      }
+    },
+    {
+      "source": "suricata",
+      "threat_type": "Attempted Information Leak",
+      "severity": "MEDIUM",
+      "description": "[ALLOWED] ET SCAN Nmap Scripting Engine User-Agent Detected | 10.0.0.99 → 10.0.0.1:8080",
+      "src_ip": "10.0.0.99",
+      "cvss_score": null,
+      "action_taken": "Событие зафиксировано, мониторинг продолжается",
+      "raw_data": {
+        "timestamp": "2025-03-01T01:40:22.012345+0000",
+        "signature": "ET SCAN Nmap Scripting Engine User-Agent Detected",
+        "category": "Attempted Information Leak",
+        "action": "allowed",
+        "src_ip": "10.0.0.99",
+        "dest_ip": "10.0.0.1",
+        "dest_port": 8080
+      }
+    },
+    {
+      "source": "suricata",
+      "threat_type": "Attempted Information Leak",
+      "severity": "HIGH",
+      "description": "[BLOCKED] ET SCAN Potential SSH Scan | 203.0.113.42 → 10.0.0.1:22",
+      "src_ip": "203.0.113.42",
+      "cvss_score": null,
+      "action_taken": "IP 203.0.113.42 уже заблокирован",
+      "raw_data": {
+        "timestamp": "2025-03-01T01:45:05.123456+0000",
+        "signature": "ET SCAN Potential SSH Scan",
+        "category": "Attempted Information Leak",
+        "action": "blocked",
+        "src_ip": "203.0.113.42",
+        "dest_ip": "10.0.0.1",
+        "dest_port": 22
+      }
+    },
+    {
+      "source": "suricata",
+      "threat_type": "Malware Command and Control Activity Detected",
+      "severity": "CRITICAL",
+      "description": "[ALLOWED] ET MALWARE Suspicious Encrypted C2 Traffic | 91.108.4.1 → 10.0.0.4:443",
+      "src_ip": "91.108.4.1",
+      "cvss_score": null,
+      "action_taken": "[ИМИТАЦИЯ] IP 91.108.4.1 добавлен в блок-лист",
+      "raw_data": {
+        "timestamp": "2025-03-01T01:50:30.234567+0000",
+        "signature": "ET MALWARE Suspicious Encrypted C2 Traffic",
+        "category": "Malware Command and Control Activity Detected",
+        "action": "allowed",
+        "src_ip": "91.108.4.1",
+        "dest_ip": "10.0.0.4",
+        "dest_port": 443
+      }
+    },
+    {
+      "source": "suricata",
+      "threat_type": "Attempted Administrator Privilege Gain",
+      "severity": "CRITICAL",
+      "description": "[BLOCKED] ET SCAN Potential RDP Brute Force | 203.0.113.42 → 10.0.0.1:3389",
+      "src_ip": "203.0.113.42",
+      "cvss_score": null,
+      "action_taken": "IP 203.0.113.42 уже заблокирован",
+      "raw_data": {
+        "timestamp": "2025-03-01T02:00:00.000000+0000",
+        "signature": "ET SCAN Potential RDP Brute Force",
+        "category": "Attempted Administrator Privilege Gain",
+        "action": "blocked",
+        "src_ip": "203.0.113.42",
+        "dest_ip": "10.0.0.1",
+        "dest_port": 3389
+      }
+    },
+    {
+      "source": "suricata",
+      "threat_type": "Suspicious DNS Activity",
+      "severity": "HIGH",
+      "description": "Подозрительный DNS-трафик: 4 запросов к домену 'malware-c2.ru' от ['10.0.0.15']",
+      "src_ip": "10.0.0.15",
+      "cvss_score": null,
+      "action_taken": "[ИМИТАЦИЯ] IP 10.0.0.15 добавлен в блок-лист",
+      "raw_data": {
+        "domain": "malware-c2.ru",
+        "count": 4,
+        "src_ips": [
+          "10.0.0.15"
+        ]
+      }
+    },
+    {
+      "source": "vulners",
+      "threat_type": "Known Vulnerability",
+      "severity": "CRITICAL",
+      "description": "SNYK:CONAN-OPENSSL-15123718: Stack-based Buffer Overflow | CVSS: 9.8",
+      "src_ip": null,
+      "cvss_score": 9.8,
+      "action_taken": "Уведомление: требуется НЕМЕДЛЕННЫЙ патчинг систем",
+      "raw_data": {
+        "vuln_id": "SNYK:CONAN-OPENSSL-15123718",
+        "title": "Stack-based Buffer Overflow",
+        "cvss_score": 9.8,
+        "description": "## Overview\n\nAffected versions of this package are vulnerable to Stack-based Buffer Overflow when parsing a CMS `AuthEnvelopedData` message. An attacker can trigger a crash by supplying AEAD ciphers such as AES-GCM with malicious initialization vectors. These are encoded in the ASN.1 parameters and ",
+        "published": "2026-01-27T16:49:21",
+        "href": "https://security.snyk.io/vuln/SNYK-CONAN-OPENSSL-15123718"
+      }
+    },
+    {
+      "source": "vulners",
+      "threat_type": "Known Vulnerability",
+      "severity": "HIGH",
+      "description": "SNYK:CONAN-OPENSSL-15123587: Stack-based Buffer Overflow | CVSS: 7.5",
+      "src_ip": null,
+      "cvss_score": 7.5,
+      "action_taken": "Уведомление: запланировать обновление безопасности",
+      "raw_data": {
+        "vuln_id": "SNYK:CONAN-OPENSSL-15123587",
+        "title": "Stack-based Buffer Overflow",
+        "cvss_score": 7.5,
+        "description": "## Overview\n\nAffected versions of this package are vulnerable to Stack-based Buffer Overflow or null pointer dereference in `pkcs12/p12_mutl.c‎`. If a user can be convinced to process a malicious PKCS#12 file, malicious `keylength` or salt values can be used to cause a crash. Subsequently, in the ca",
+        "published": "2026-01-27T16:49:31",
+        "href": "https://security.snyk.io/vuln/SNYK-CONAN-OPENSSL-15123587"
+      }
+    },
+    {
+      "source": "vulners",
+      "threat_type": "Known Vulnerability",
+      "severity": "HIGH",
+      "description": "SNYK:CONAN-OPENSSL-15124519: Out-of-bounds Write | CVSS: 8.1",
+      "src_ip": null,
+      "cvss_score": 8.1,
+      "action_taken": "Уведомление: запланировать обновление безопасности",
+      "raw_data": {
+        "vuln_id": "SNYK:CONAN-OPENSSL-15124519",
+        "title": "Out-of-bounds Write",
+        "cvss_score": 8.1,
+        "description": "## Overview\n\nAffected versions of this package are vulnerable to Out-of-bounds Write in the `OPENSSL_uni2utf8()` function. If a user can be convinced to process a malicious PKCS#12 file, the attacker can supply a `BMPString` (UTF-16BE) friendly name containing a non-ASCII BMP code point, which trigg",
+        "published": "2026-01-27T16:49:19",
+        "href": "https://security.snyk.io/vuln/SNYK-CONAN-OPENSSL-15124519"
+      }
+    },
+    {
+      "source": "vulners",
+      "threat_type": "Known Vulnerability",
+      "severity": "HIGH",
+      "description": "SNYK:RUBY-OPENSSL-6036190: Missing Cryptographic Step | CVSS: 7.5",
+      "src_ip": null,
+      "cvss_score": 7.5,
+      "action_taken": "Уведомление: запланировать обновление безопасности",
+      "raw_data": {
+        "vuln_id": "SNYK:RUBY-OPENSSL-6036190",
+        "title": "Missing Cryptographic Step",
+        "cvss_score": 7.5,
+        "description": "## Overview\n[openssl](https://rubygems.org/gems/openssl) is a package that wraps the OpenSSL library.\n\nAffected versions of this package are vulnerable to Missing Cryptographic Step when the `EVP_EncryptInit_ex2()`, `EVP_DecryptInit_ex2()` or `EVP_CipherInit_ex2()` functions are used. An attacker ca",
+        "published": "2023-10-24T15:00:00",
+        "href": "https://security.snyk.io/vuln/SNYK-RUBY-OPENSSL-6036190"
+      }
+    }
+  ]
+}
