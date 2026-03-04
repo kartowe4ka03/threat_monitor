@@ -14,3 +14,4 @@ vulners,Known Vulnerability,CRITICAL,SNYK:CONAN-OPENSSL-15123718: Stack-based Bu
 vulners,Known Vulnerability,HIGH,SNYK:CONAN-OPENSSL-15123587: Stack-based Buffer Overflow | CVSS: 7.5,,7.5,Уведомление: запланировать обновление безопасности
 vulners,Known Vulnerability,HIGH,SNYK:CONAN-OPENSSL-15124519: Out-of-bounds Write | CVSS: 8.1,,8.1,Уведомление: запланировать обновление безопасности
 vulners,Known Vulnerability,HIGH,SNYK:RUBY-OPENSSL-6036190: Missing Cryptographic Step | CVSS: 7.5,,7.5,Уведомление: запланировать обновление безопасности
+vulners,Known Vulnerability,HIGH,SNYK:CONAN-OPENSSL-15124561: NULL Pointer Dereference | CVSS: 8.2,,8.2,Уведомление: запланировать обновление безопасности

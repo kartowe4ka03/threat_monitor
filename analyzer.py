@@ -202,6 +202,7 @@ class SuricataLogParser:
             )
         return suspicious
 
+
     def to_dataframe(self) -> pd.DataFrame:
         """
         Преобразует все загруженные события в DataFrame для удобства
@@ -516,11 +517,6 @@ class ThreatAnalyzer:
     # ------------------------------------------------------------------
     # Анализ данных Suricata
     # ------------------------------------------------------------------
-    def _severity_label(self, severity_int: int) -> str:
-        """Числовой приоритет Suricata → текстовая метка угрозы."""
-        return {1: "CRITICAL", 2: "HIGH", 3: "MEDIUM"}.get(severity_int, "LOW")
-
-
     def _analyze_suricata(self) -> None:
         """
         Анализирует алерты Suricata и подозрительный DNS-трафик.
@@ -528,7 +524,7 @@ class ThreatAnalyzer:
         """
         alerts = self.log_parser.get_alerts()
         for alert in alerts:
-            severity = self._severity_label(alert.severity)
+            severity = self.log_parser._severity_label(alert.severity)
             self.threat_events.append(
                 ThreatEvent(
                     source="suricata",
@@ -650,6 +646,7 @@ class ThreatAnalyzer:
         print(f"  Итого угроз: {len(self.threat_events)}")
         print(f"  Заблокировано IP: {len(self.blocked_ips)}")
         print("=" * 70 + "\n")
+
 
     def _decide_action(self, event: ThreatEvent) -> str:
         """

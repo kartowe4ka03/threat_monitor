@@ -1,4 +1,7 @@
 /__pycache__
+/reports_output
 .env
 *.log
 *.pdf
+*.docx
+*.tmp

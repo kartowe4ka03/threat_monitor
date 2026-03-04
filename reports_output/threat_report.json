@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-03-03T09:05:01.124168+00:00",
+  "generated_at": "2026-03-04T09:23:42.187540+00:00",
   "summary": {
-    "total_threats": 15,
+    "total_threats": 16,
     "severity_distribution": {
       "CRITICAL": 7,
-      "HIGH": 7,
+      "HIGH": 8,
       "MEDIUM": 1,
       "LOW": 0
     },
     "blocked_ips": [
-      "10.0.0.15",
       "172.16.0.200",
+      "10.0.0.15",
+      "192.168.1.105",
       "203.0.113.42",
       "91.108.4.1",
-      "192.168.1.105",
       "198.51.100.77"
     ],
     "top_source_ips": [
@@ -38,7 +38,7 @@
         "count": 1
       }
     ],
-    "vulners_vulnerabilities": 4,
+    "vulners_vulnerabilities": 5,
     "suricata_alerts": 11
   },
   "threats": [
@@ -304,6 +304,23 @@
         "description": "## Overview\n[openssl](https://rubygems.org/gems/openssl) is a package that wraps the OpenSSL library.\n\nAffected versions of this package are vulnerable to Missing Cryptographic Step when the `EVP_EncryptInit_ex2()`, `EVP_DecryptInit_ex2()` or `EVP_CipherInit_ex2()` functions are used. An attacker ca",
         "published": "2023-10-24T15:00:00",
         "href": "https://security.snyk.io/vuln/SNYK-RUBY-OPENSSL-6036190"
+      }
+    },
+    {
+      "source": "vulners",
+      "threat_type": "Known Vulnerability",
+      "severity": "HIGH",
+      "description": "SNYK:CONAN-OPENSSL-15124561: NULL Pointer Dereference | CVSS: 8.2",
+      "src_ip": null,
+      "cvss_score": 8.2,
+      "action_taken": "Уведомление: запланировать обновление безопасности",
+      "raw_data": {
+        "vuln_id": "SNYK:CONAN-OPENSSL-15124561",
+        "title": "NULL Pointer Dereference",
+        "cvss_score": 8.2,
+        "description": "## Overview\n\nAffected versions of this package are vulnerable to NULL Pointer Dereference when processing QUIC data in the `SSL_CIPHER_find()` function. An attacker can interrupt service by sending an unknown or unsupported cipher ID.\n## Remediation\nUpgrade `openssl` to version 3.3.6, 3.4.4, 3.5.5, ",
+        "published": "2026-01-27T16:49:16",
+        "href": "https://security.snyk.io/vuln/SNYK-CONAN-OPENSSL-15124561"
       }
     }
   ]

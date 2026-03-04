@@ -364,7 +364,7 @@ class ReportGenerator:
             )
 
         ax.set_title(
-            "Временна́я шкала алертов Suricata",
+            "Временная шкала алертов Suricata",
             fontsize=14,
             fontweight="bold",
             pad=15,
@@ -399,8 +399,8 @@ class ReportGenerator:
         Универсальный метод, формирующий все отчёты и графики за один вызов.
 
         Params:
-            summary (dict): Итоговая сводка по угрозам.
-            threat_events (list[ThreatEvent]): Список объектов ThreatEvent.
+            summary (dict): Итоговая сводка по угрозам (из ThreatAnalyzer.get_summary()).
+            threat_events (list[ThreatEvent]): Список событий-алертов и уязвимостей.
             threats_df (pd.DataFrame): DataFrame с угрозами (из ThreatAnalyzer.get_threats_dataframe()).
             vulnerabilities : list[Vulnerability]: Список уязвимостей с CVSS >= cvss_threshold (задается в .env).
             suricata_df (pd.DataFrame): DataFrame с колонками timestamp и severity.
